@@ -17,7 +17,8 @@ export interface Listing {
   imageUrl: string
 }
 
-export const heroImageUrl = 'https://placehold.co/2400x1600?text=Hero+Photograph'
+export const heroImageUrl =
+  'https://images.unsplash.com/photo-1570129477492-45c003edd2be?q=80&w=2400&auto=format&fit=crop'
 
 export const agent: Agent = {
   name: 'Dana Ruiz',
