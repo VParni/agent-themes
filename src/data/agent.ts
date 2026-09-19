@@ -1,0 +1,70 @@
+export interface Agent {
+  name: string
+  tagline: string
+  bio: string
+  phone: string
+  email: string
+  photoUrl: string
+}
+
+export interface Listing {
+  address: string
+  price: number
+  beds: number
+  baths: number
+  squareFeet: number
+  description: string
+  imageUrl: string
+}
+
+export const agent: Agent = {
+  name: 'Dana Ruiz',
+  tagline: 'Straightforward guidance for buying and selling in Millbrook Valley.',
+  bio: "I've spent the last eleven years listing and selling homes across Millbrook Valley, from starter properties to move-up homes. My approach is simple: clear numbers, honest timelines, and paperwork you understand before you sign it. Whether this is a first purchase or a fifth, I'll walk every step with you and answer the questions other agents skip.",
+  phone: '(555) 214-8830',
+  email: 'dana.ruiz@example.com',
+  photoUrl: 'https://placehold.co/480x480?text=Dana+Ruiz',
+}
+
+export const listings: Listing[] = [
+  {
+    address: '124 Larkspur Court',
+    price: 412000,
+    beds: 4,
+    baths: 2,
+    squareFeet: 2400,
+    description:
+      'Four bedrooms across 2,400 square feet, with an updated kitchen and an open living and dining layout. Fenced rear yard with mature oaks and a covered patio. Two-car garage, cul-de-sac lot, eight minutes to I-40.',
+    imageUrl: 'https://placehold.co/1200x800?text=124+Larkspur+Ct',
+  },
+  {
+    address: '88 Briar Hollow Road',
+    price: 349900,
+    beds: 3,
+    baths: 2,
+    squareFeet: 1850,
+    description:
+      'Three bedrooms, 1,850 square feet, single story with vaulted ceilings in the main living area. New roof in 2023, updated HVAC, and a finished two-car garage. Corner lot with an irrigation system and raised garden beds.',
+    imageUrl: 'https://placehold.co/1200x800?text=88+Briar+Hollow+Rd',
+  },
+  {
+    address: '502 Chestnut Ridge Lane',
+    price: 468500,
+    beds: 5,
+    baths: 3,
+    squareFeet: 3100,
+    description:
+      'Five bedrooms and 3,100 square feet across two stories, with a finished walkout basement and a dedicated home office. Primary bedroom suite with a walk-in closet and double vanity. Deck overlooking a wooded half-acre lot.',
+    imageUrl: 'https://placehold.co/1200x800?text=502+Chestnut+Ridge+Ln',
+  },
+  {
+    address: '17 Foxglove Terrace',
+    price: 298000,
+    beds: 3,
+    baths: 1.5,
+    squareFeet: 1620,
+    description:
+      'Three bedrooms, 1.5 baths, 1,620 square feet on a level lot with a detached one-car garage. Original hardwood floors throughout, an updated electrical panel, and a screened-in back porch. Ten-minute drive to the county park and greenway trail.',
+    imageUrl: 'https://placehold.co/1200x800?text=17+Foxglove+Terrace',
+  },
+]
