@@ -1,0 +1,57 @@
+import type { Theme } from './types'
+
+export const modernTheme: Theme = {
+  id: 'modern',
+  name: 'Modern',
+  googleFontsUrl: 'https://fonts.googleapis.com/css2?family=Geist:wght@100..900&display=swap',
+  typography: {
+    fontDisplay: "'Geist', sans-serif",
+    fontBody: "'Geist', sans-serif",
+    scale: {
+      '-1': '13px',
+      '0': '15px',
+      '1': '18px',
+      '2': '22px',
+      '3': '26px',
+      '4': '31px',
+      '5': '37px',
+    },
+    leadingTight: '1.2',
+    leadingNormal: '1.5',
+    leadingLoose: '1.5',
+    trackingDisplay: '-0.01em',
+    measure: '60ch',
+  },
+  space: {
+    scale: {
+      1: '4px',
+      2: '8px',
+      3: '12px',
+      4: '16px',
+      5: '24px',
+      6: '32px',
+      7: '48px',
+      8: '72px',
+    },
+    sectionY: '96px',
+    gutter: '24px',
+  },
+  form: {
+    radius: '6px',
+    borderWidth: '1px',
+    imageRatio: '4 / 3',
+    heroHeight: 'min(70svh, 640px)',
+    imageFilter: 'none',
+  },
+  color: {
+    background: '#FFFFFF',
+    foreground: '#111318',
+    muted: '#F2F3F5',
+    mutedForeground: '#5B6470',
+    accent: '#2A5BD7',
+    accentForeground: '#FFFFFF',
+    border: '#E1E4E9',
+    scrim: 'rgba(17, 19, 24, 0.82)',
+    onMedia: '#FFFFFF',
+  },
+}
