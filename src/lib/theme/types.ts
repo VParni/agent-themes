@@ -44,6 +44,7 @@ export interface Theme {
     borderWidth: string
     imageRatio: string
     heroHeight: string
+    imageFilter: string
   }
   color: {
     background: string

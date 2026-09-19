@@ -39,7 +39,8 @@ export const listings: Listing[] = [
     squareFeet: 2400,
     description:
       "Four bedrooms across 2,400 square feet, with an updated kitchen and an open living and dining layout. Fenced rear yard with mature oaks and a covered patio. Two-car garage, cul-de-sac lot, eight minutes to I-40.",
-    imageUrl: "https://placehold.co/1200x800?text=124+Larkspur+Ct",
+    imageUrl:
+      "https://images.unsplash.com/photo-1650674731121-40ba5c71f2fe?q=80&w=2400&auto=format&fit=crop",
   },
   {
     address: "88 Briar Hollow Road",
@@ -49,7 +50,7 @@ export const listings: Listing[] = [
     squareFeet: 1850,
     description:
       "Three bedrooms, 1,850 square feet, single story with vaulted ceilings in the main living area. New roof in 2023, updated HVAC, and a finished two-car garage. Corner lot with an irrigation system and raised garden beds.",
-    imageUrl: "https://placehold.co/1200x800?text=88+Briar+Hollow+Rd",
+    imageUrl: "https://images.unsplash.com/photo-1706799229607-f5e02ada68c4?q=80&w=2400&auto=format&fit=crop",
   },
   {
     address: "502 Chestnut Ridge Lane",
@@ -59,7 +60,7 @@ export const listings: Listing[] = [
     squareFeet: 3100,
     description:
       "Five bedrooms and 3,100 square feet across two stories, with a finished walkout basement and a dedicated home office. Primary bedroom suite with a walk-in closet and double vanity. Deck overlooking a wooded half-acre lot.",
-    imageUrl: "https://placehold.co/1200x800?text=502+Chestnut+Ridge+Ln",
+    imageUrl: "https://images.unsplash.com/photo-1706799229607-f5e02ada68c4?q=80&w=2400&auto=format&fit=crop",
   },
   {
     address: "17 Foxglove Terrace",
@@ -69,6 +70,6 @@ export const listings: Listing[] = [
     squareFeet: 1620,
     description:
       "Three bedrooms, 1.5 baths, 1,620 square feet on a level lot with a detached one-car garage. Original hardwood floors throughout, an updated electrical panel, and a screened-in back porch. Ten-minute drive to the county park and greenway trail.",
-    imageUrl: "https://placehold.co/1200x800?text=17+Foxglove+Terrace",
+    imageUrl: "https://images.unsplash.com/photo-1647579350413-a6ada4e480ed?q=80&w=2400&auto=format&fit=crop",
   },
 ];

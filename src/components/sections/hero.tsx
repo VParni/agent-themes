@@ -9,7 +9,7 @@ export function Hero() {
       <img
         src={heroImageUrl}
         alt="Exterior of a gray wooden house with large windows and a covered porch"
-        className="absolute inset-0 h-full w-full object-cover"
+        className="absolute inset-0 h-full w-full object-cover [filter:var(--image-filter)]"
       />
       <div className="absolute bottom-[var(--space-6)] left-[var(--gutter)] flex max-w-[var(--measure)] flex-col gap-[var(--space-2)] rounded-[var(--radius)] bg-[var(--scrim)] px-[var(--space-4)] py-[var(--space-3)] text-[var(--on-media)]">
         <div className="flex flex-col gap-[var(--space-1)]">
