@@ -1,0 +1,40 @@
+import type { Theme } from './types'
+
+/**
+ * Maps a theme object to the CSS custom property names defined by the
+ * theme token contract in CLAUDE.md. This is the single place that
+ * translates theme data into `--custom-property` names.
+ */
+export function themeToCssVariables(theme: Theme): Record<string, string> {
+  const vars: Record<string, string> = {
+    '--font-display': theme.typography.fontDisplay,
+    '--font-body': theme.typography.fontBody,
+    '--leading-tight': theme.typography.leadingTight,
+    '--leading-normal': theme.typography.leadingNormal,
+    '--leading-loose': theme.typography.leadingLoose,
+    '--tracking-display': theme.typography.trackingDisplay,
+    '--measure': theme.typography.measure,
+    '--section-y': theme.space.sectionY,
+    '--gutter': theme.space.gutter,
+    '--radius': theme.form.radius,
+    '--border-width': theme.form.borderWidth,
+    '--image-ratio': theme.form.imageRatio,
+    '--background': theme.color.background,
+    '--foreground': theme.color.foreground,
+    '--muted': theme.color.muted,
+    '--muted-foreground': theme.color.mutedForeground,
+    '--accent': theme.color.accent,
+    '--accent-foreground': theme.color.accentForeground,
+    '--border': theme.color.border,
+  }
+
+  for (const [step, value] of Object.entries(theme.typography.scale)) {
+    vars[`--step-${step}`] = value
+  }
+
+  for (const [step, value] of Object.entries(theme.space.scale)) {
+    vars[`--space-${step}`] = value
+  }
+
+  return vars
+}
