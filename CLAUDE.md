@@ -51,6 +51,7 @@ Every theme object provides:
 - `--radius` — border radius
 - `--border-width`
 - `--image-ratio` — aspect ratio for listing photography
+- `--hero-height` — height of the full-bleed hero
 
 **Color**
 - `--background`, `--foreground`
@@ -58,6 +59,7 @@ Every theme object provides:
 - `--accent`, `--accent-foreground`
 - `--border`
 - `--scrim` — overlay gradient color for text legibility over photography
+- `--on-media` — type color for text set directly over photography
 
 ## Themes
 

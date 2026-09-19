@@ -43,6 +43,7 @@ export interface Theme {
     radius: string
     borderWidth: string
     imageRatio: string
+    heroHeight: string
   }
   color: {
     background: string
@@ -53,5 +54,6 @@ export interface Theme {
     accentForeground: string
     border: string
     scrim: string
+    onMedia: string
   }
 }

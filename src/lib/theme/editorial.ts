@@ -41,6 +41,7 @@ export const editorialTheme: Theme = {
     radius: "0px",
     borderWidth: "1px",
     imageRatio: "3 / 2",
+    heroHeight: "min(88svh, 900px)",
   },
   color: {
     background: "#FAFAF8",
@@ -51,5 +52,6 @@ export const editorialTheme: Theme = {
     accentForeground: "#FDFCFA",
     border: "#E2DDD5",
     scrim: "rgba(20, 20, 20, 0.65)",
+    onMedia: "#FDFCFA",
   },
 };

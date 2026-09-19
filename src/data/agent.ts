@@ -17,6 +17,8 @@ export interface Listing {
   imageUrl: string
 }
 
+export const heroImageUrl = 'https://placehold.co/2400x1600?text=Hero+Photograph'
+
 export const agent: Agent = {
   name: 'Dana Ruiz',
   tagline: 'Straightforward guidance for buying and selling in Millbrook Valley.',

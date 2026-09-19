@@ -19,6 +19,7 @@ export function themeToCssVariables(theme: Theme): Record<string, string> {
     '--radius': theme.form.radius,
     '--border-width': theme.form.borderWidth,
     '--image-ratio': theme.form.imageRatio,
+    '--hero-height': theme.form.heroHeight,
     '--background': theme.color.background,
     '--foreground': theme.color.foreground,
     '--muted': theme.color.muted,
@@ -27,6 +28,7 @@ export function themeToCssVariables(theme: Theme): Record<string, string> {
     '--accent-foreground': theme.color.accentForeground,
     '--border': theme.color.border,
     '--scrim': theme.color.scrim,
+    '--on-media': theme.color.onMedia,
   }
 
   for (const [step, value] of Object.entries(theme.typography.scale)) {
