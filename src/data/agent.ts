@@ -17,8 +17,10 @@ export interface Listing {
   imageUrl: string;
 }
 
-export const heroImageUrl =
-  "https://images.unsplash.com/photo-1592595896616-c37162298647?q=80&w=2400&auto=format&fit=crop";
+export interface HeroImage {
+  url: string;
+  alt: string;
+}
 
 export const agent: Agent = {
   name: "Dana Ruiz",
@@ -27,7 +29,8 @@ export const agent: Agent = {
   bio: "I've spent the last eleven years listing and selling homes across Millbrook Valley, from starter properties to move-up homes. My approach is simple: clear numbers, honest timelines, and paperwork you understand before you sign it. Whether this is a first purchase or a fifth, I'll walk every step with you and answer the questions other agents skip.",
   phone: "(555) 214-8830",
   email: "dana.ruiz@example.com",
-  photoUrl: "https://placehold.co/480x480?text=Dana+Ruiz",
+  photoUrl:
+    "https://images.pexels.com/photos/12421121/pexels-photo-12421121.jpeg?auto=compress&w=960",
 };
 
 export const listings: Listing[] = [
@@ -50,7 +53,8 @@ export const listings: Listing[] = [
     squareFeet: 1850,
     description:
       "Three bedrooms, 1,850 square feet, single story with vaulted ceilings in the main living area. New roof in 2023, updated HVAC, and a finished two-car garage. Corner lot with an irrigation system and raised garden beds.",
-    imageUrl: "https://images.unsplash.com/photo-1706799229607-f5e02ada68c4?q=80&w=2400&auto=format&fit=crop",
+    imageUrl:
+      "https://images.unsplash.com/photo-1706799229607-f5e02ada68c4?q=80&w=2400&auto=format&fit=crop",
   },
   {
     address: "502 Chestnut Ridge Lane",
@@ -60,7 +64,8 @@ export const listings: Listing[] = [
     squareFeet: 3100,
     description:
       "Five bedrooms and 3,100 square feet across two stories, with a finished walkout basement and a dedicated home office. Primary bedroom suite with a walk-in closet and double vanity. Deck overlooking a wooded half-acre lot.",
-    imageUrl: "https://images.unsplash.com/photo-1706799229607-f5e02ada68c4?q=80&w=2400&auto=format&fit=crop",
+    imageUrl:
+      "https://images.unsplash.com/photo-1602262439568-5bad466de505?q=80&w=2400&auto=format&fit=crop",
   },
   {
     address: "17 Foxglove Terrace",
@@ -70,6 +75,30 @@ export const listings: Listing[] = [
     squareFeet: 1620,
     description:
       "Three bedrooms, 1.5 baths, 1,620 square feet on a level lot with a detached one-car garage. Original hardwood floors throughout, an updated electrical panel, and a screened-in back porch. Ten-minute drive to the county park and greenway trail.",
-    imageUrl: "https://images.unsplash.com/photo-1647579350413-a6ada4e480ed?q=80&w=2400&auto=format&fit=crop",
+    imageUrl:
+      "https://images.unsplash.com/photo-1647579350413-a6ada4e480ed?q=80&w=2400&auto=format&fit=crop",
+  },
+];
+
+export const heroImages: HeroImage[] = [
+  {
+    url: "https://images.unsplash.com/photo-1592595896616-c37162298647?q=80&w=2400&auto=format&fit=crop",
+    alt: "Cream brick cottage-style home with brown shutters, an arched entry, and flower beds lining the front walk",
+  },
+  {
+    url: listings[0].imageUrl,
+    alt: "Two-story stone-and-stucco home with a covered front porch and steep gabled roofline",
+  },
+  {
+    url: listings[1].imageUrl,
+    alt: "Gray two-story farmhouse with a covered front porch, white railings, and a second-floor balcony",
+  },
+  {
+    url: listings[2].imageUrl,
+    alt: "Beige split-level home with an attached two-car garage and a paved driveway",
+  },
+  {
+    url: listings[3].imageUrl,
+    alt: "White farmhouse-style two-story home with board-and-batten siding and a three-car garage",
   },
 ];

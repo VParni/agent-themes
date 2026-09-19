@@ -1,16 +1,79 @@
-import { agent, heroImageUrl } from '@/data/agent'
+import { ChevronLeft, ChevronRight } from 'lucide-react'
+import { useState } from 'react'
+import { agent, heroImages } from '@/data/agent'
 
 const phoneHref = `tel:+1${agent.phone.replace(/\D/g, '')}`
 const emailHref = `mailto:${agent.email}`
 
+/**
+ * Controls sit directly over unpredictable photography, so their focus
+ * ring uses --on-media (verified high-contrast against the scrim-backed
+ * control surfaces) rather than --accent, which is nearly the same
+ * luminance as the scrim and would be invisible.
+ */
+const controlFocusRing =
+  'focus-visible:outline focus-visible:outline-[length:var(--border-width)] focus-visible:outline-[var(--on-media)] focus-visible:outline-offset-[var(--space-1)]'
+
 export function Hero() {
+  const [index, setIndex] = useState(0)
+  const image = heroImages[index]
+
+  function goTo(nextIndex: number) {
+    setIndex((nextIndex + heroImages.length) % heroImages.length)
+  }
+
   return (
     <header className="relative h-[var(--hero-height)] w-full overflow-hidden">
       <img
-        src={heroImageUrl}
-        alt="Exterior of a gray wooden house with large windows and a covered porch"
+        src={image.url}
+        alt={image.alt}
         className="absolute inset-0 h-full w-full object-cover [filter:var(--image-filter)]"
       />
+
+      <button
+        type="button"
+        aria-label="Previous photo"
+        onClick={() => goTo(index - 1)}
+        className={`absolute top-1/2 left-[var(--gutter)] flex h-[calc(var(--space-4)*2)] w-[calc(var(--space-4)*2)] -translate-y-1/2 items-center justify-center rounded-[var(--radius)] bg-[var(--scrim)] text-[var(--on-media)] ${controlFocusRing}`}
+      >
+        <ChevronLeft aria-hidden="true" className="h-[var(--space-4)] w-[var(--space-4)]" />
+      </button>
+
+      <button
+        type="button"
+        aria-label="Next photo"
+        onClick={() => goTo(index + 1)}
+        className={`absolute top-1/2 right-[var(--gutter)] flex h-[calc(var(--space-4)*2)] w-[calc(var(--space-4)*2)] -translate-y-1/2 items-center justify-center rounded-[var(--radius)] bg-[var(--scrim)] text-[var(--on-media)] ${controlFocusRing}`}
+      >
+        <ChevronRight aria-hidden="true" className="h-[var(--space-4)] w-[var(--space-4)]" />
+      </button>
+
+      <div className="absolute inset-x-0 top-[var(--space-4)] flex justify-center">
+        <div className="flex items-center gap-[var(--space-1)] rounded-[var(--radius)] bg-[var(--scrim)] px-[var(--space-2)] py-[var(--space-1)]">
+          {heroImages.map((img, i) => (
+            <button
+              key={img.url}
+              type="button"
+              aria-label={`Show photo ${i + 1} of ${heroImages.length}`}
+              aria-current={i === index ? 'true' : undefined}
+              onClick={() => goTo(i)}
+              className={`flex h-[var(--space-4)] w-[var(--space-4)] items-center justify-center ${controlFocusRing}`}
+            >
+              <span
+                aria-hidden="true"
+                className={`h-[var(--space-2)] w-[var(--space-2)] rounded-[var(--radius)] ${
+                  i === index ? 'bg-[var(--on-media)]' : 'bg-[var(--on-media)]/40'
+                }`}
+              />
+            </button>
+          ))}
+        </div>
+      </div>
+
+      <p role="status" aria-live="polite" className="sr-only">
+        {`Showing photo ${index + 1} of ${heroImages.length}: ${image.alt}`}
+      </p>
+
       <div className="absolute bottom-[var(--space-6)] left-[var(--gutter)] flex max-w-[var(--measure)] flex-col gap-[var(--space-2)] rounded-[var(--radius)] bg-[var(--scrim)] px-[var(--space-4)] py-[var(--space-3)] text-[var(--on-media)]">
         <div className="flex flex-col gap-[var(--space-1)]">
           <h1 className="font-[family-name:var(--font-display)] text-[length:var(--step-1)] leading-[var(--leading-tight)] tracking-[var(--tracking-display)]">
