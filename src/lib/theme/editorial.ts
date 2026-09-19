@@ -51,7 +51,7 @@ export const editorialTheme: Theme = {
     accent: "#1A3D32",
     accentForeground: "#FDFCFA",
     border: "#E2DDD5",
-    scrim: "rgba(20, 20, 20, 0.65)",
+    scrim: "rgba(10, 10, 10, 0.82)",
     onMedia: "#FDFCFA",
   },
 };
