@@ -57,6 +57,7 @@ Every theme object provides:
 - `--muted`, `--muted-foreground`
 - `--accent`, `--accent-foreground`
 - `--border`
+- `--scrim` — overlay gradient color for text legibility over photography
 
 ## Themes
 

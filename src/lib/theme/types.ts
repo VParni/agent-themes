@@ -52,5 +52,6 @@ export interface Theme {
     accent: string
     accentForeground: string
     border: string
+    scrim: string
   }
 }

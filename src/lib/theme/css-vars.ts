@@ -26,6 +26,7 @@ export function themeToCssVariables(theme: Theme): Record<string, string> {
     '--accent': theme.color.accent,
     '--accent-foreground': theme.color.accentForeground,
     '--border': theme.color.border,
+    '--scrim': theme.color.scrim,
   }
 
   for (const [step, value] of Object.entries(theme.typography.scale)) {
