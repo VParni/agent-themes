@@ -6,43 +6,21 @@ const phoneHref = `tel:+1${agent.phone.replace(/\D/g, '')}`
 const emailHref = `mailto:${agent.email}`
 
 /**
- * Controls sit directly over unpredictable photography, so their focus
- * ring uses --on-media (verified high-contrast against the scrim-backed
- * control surfaces) rather than --accent, which is nearly the same
- * luminance as the scrim and would be invisible.
+ * Prev/next arrows sit directly over unpredictable photography, so their
+ * focus ring uses --on-media (verified high-contrast against the
+ * scrim-backed control surfaces) rather than --accent, which is nearly
+ * the same luminance as the scrim and would be invisible.
  */
-const controlFocusRing =
+const arrowFocusRing =
   'focus-visible:outline focus-visible:outline-[length:var(--border-width)] focus-visible:outline-[var(--on-media)] focus-visible:outline-offset-[var(--space-1)]'
 
-/** For controls that sit on the plain page background instead of over photography. */
-const pageFocusRing =
+/** Dots sit below the hero on the plain page background at every breakpoint now. */
+const dotFocusRing =
   'focus-visible:outline focus-visible:outline-[length:var(--border-width)] focus-visible:outline-[var(--accent)] focus-visible:outline-offset-[var(--space-1)]'
 
-/**
- * Rendered twice: once absolutely positioned over the photo (desktop,
- * lg+), once as a normal-flow row below the agent detail block
- * (mobile, below lg). The two contexts need different colors — media
- * variant uses the scrim/on-media pairing already verified safe over
- * photography; page variant uses foreground/accent, matching every
- * other control that sits on the plain page background.
- */
-function DotIndicators({
-  index,
-  onSelect,
-  variant,
-  className = '',
-}: {
-  index: number
-  onSelect: (i: number) => void
-  variant: 'media' | 'page'
-  className?: string
-}) {
-  const isMedia = variant === 'media'
-
+function DotIndicators({ index, onSelect }: { index: number; onSelect: (i: number) => void }) {
   return (
-    <div
-      className={`flex items-center gap-[var(--space-1)] ${isMedia ? 'rounded-[var(--radius)] bg-[var(--scrim)] px-[var(--space-2)] py-[var(--space-1)]' : ''} ${className}`}
-    >
+    <div className="flex items-center gap-[var(--space-1)]">
       {heroImages.map((img, i) => (
         <button
           key={img.url}
@@ -50,18 +28,12 @@ function DotIndicators({
           aria-label={`Show photo ${i + 1} of ${heroImages.length}`}
           aria-current={i === index ? 'true' : undefined}
           onClick={() => onSelect(i)}
-          className={`flex h-[var(--space-4)] w-[var(--space-4)] items-center justify-center ${isMedia ? controlFocusRing : pageFocusRing}`}
+          className={`flex h-[var(--space-4)] w-[var(--space-4)] items-center justify-center ${dotFocusRing}`}
         >
           <span
             aria-hidden="true"
             className={`h-[var(--space-2)] w-[var(--space-2)] rounded-[var(--radius)] ${
-              i === index
-                ? isMedia
-                  ? 'bg-[var(--on-media)]'
-                  : 'bg-[var(--foreground)]'
-                : isMedia
-                  ? 'bg-[var(--on-media)]/40'
-                  : 'bg-[var(--muted-foreground)]/50'
+              i === index ? 'bg-[var(--foreground)]' : 'bg-[var(--muted-foreground)]/50'
             }`}
           />
         </button>
@@ -91,7 +63,7 @@ export function Hero() {
           type="button"
           aria-label="Previous photo"
           onClick={() => goTo(index - 1)}
-          className={`absolute top-1/2 left-[var(--gutter)] hidden h-[calc(var(--space-4)*2)] w-[calc(var(--space-4)*2)] -translate-y-1/2 items-center justify-center rounded-[var(--radius)] bg-[var(--scrim)] text-[var(--on-media)] lg:flex ${controlFocusRing}`}
+          className={`absolute top-1/2 left-[var(--gutter)] hidden h-[calc(var(--space-4)*2)] w-[calc(var(--space-4)*2)] -translate-y-1/2 items-center justify-center rounded-[var(--radius)] bg-[var(--scrim)] text-[var(--on-media)] lg:flex ${arrowFocusRing}`}
         >
           <ChevronLeft aria-hidden="true" className="h-[var(--space-4)] w-[var(--space-4)]" />
         </button>
@@ -100,14 +72,10 @@ export function Hero() {
           type="button"
           aria-label="Next photo"
           onClick={() => goTo(index + 1)}
-          className={`absolute top-1/2 right-[var(--gutter)] hidden h-[calc(var(--space-4)*2)] w-[calc(var(--space-4)*2)] -translate-y-1/2 items-center justify-center rounded-[var(--radius)] bg-[var(--scrim)] text-[var(--on-media)] lg:flex ${controlFocusRing}`}
+          className={`absolute top-1/2 right-[var(--gutter)] hidden h-[calc(var(--space-4)*2)] w-[calc(var(--space-4)*2)] -translate-y-1/2 items-center justify-center rounded-[var(--radius)] bg-[var(--scrim)] text-[var(--on-media)] lg:flex ${arrowFocusRing}`}
         >
           <ChevronRight aria-hidden="true" className="h-[var(--space-4)] w-[var(--space-4)]" />
         </button>
-
-        <div className="absolute inset-x-0 top-[var(--space-4)] hidden justify-center lg:flex">
-          <DotIndicators index={index} onSelect={goTo} variant="media" />
-        </div>
 
         <p role="status" aria-live="polite" className="sr-only">
           {`Showing photo ${index + 1} of ${heroImages.length}: ${image.alt}`}
@@ -129,8 +97,8 @@ export function Hero() {
         </div>
       </header>
 
-      <div className="flex justify-center py-[var(--space-3)] lg:hidden">
-        <DotIndicators index={index} onSelect={goTo} variant="page" />
+      <div className="flex justify-center py-[var(--space-3)]">
+        <DotIndicators index={index} onSelect={goTo} />
       </div>
     </>
   )
