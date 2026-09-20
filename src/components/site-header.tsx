@@ -1,4 +1,6 @@
 import { agent } from '@/data/agent'
+import { useTheme } from '@/hooks/use-theme'
+import { themes, type ThemeId } from '@/lib/theme/registry'
 
 const focusRing =
   'focus-visible:outline focus-visible:outline-[length:var(--border-width)] focus-visible:outline-[var(--accent)] focus-visible:outline-offset-[var(--space-1)]'
@@ -8,6 +10,38 @@ const navLinks = [
   { href: '#about', label: 'About' },
   { href: '#contact', label: 'Contact' },
 ]
+
+function ThemeSwitcher() {
+  const { themeId, setThemeId } = useTheme()
+
+  return (
+    <div
+      role="group"
+      aria-label="Theme"
+      className="flex items-center gap-[var(--space-1)]"
+    >
+      {Object.entries(themes).map(([id, theme]) => {
+        const isActive = id === themeId
+
+        return (
+          <button
+            key={id}
+            type="button"
+            aria-pressed={isActive}
+            onClick={() => setThemeId(id as ThemeId)}
+            className={`rounded-[var(--radius)] border-[length:var(--border-width)] border-[color:var(--border)] px-[var(--space-2)] py-[var(--space-1)] font-[family-name:var(--font-body)] text-[length:var(--step--1)] ${
+              isActive
+                ? 'bg-[var(--accent)] text-[var(--accent-foreground)]'
+                : 'bg-transparent text-[var(--foreground)]'
+            } ${focusRing}`}
+          >
+            {theme.name}
+          </button>
+        )
+      })}
+    </div>
+  )
+}
 
 export function SiteHeader() {
   return (
@@ -22,20 +56,23 @@ export function SiteHeader() {
         <span className="font-[family-name:var(--font-display)] text-[length:var(--step-0)] text-[var(--foreground)]">
           {agent.name}
         </span>
-        <nav aria-label="Primary">
-          <ul className="flex items-center gap-[var(--space-4)]">
-            {navLinks.map((link) => (
-              <li key={link.href}>
-                <a
-                  href={link.href}
-                  className={`font-[family-name:var(--font-body)] text-[length:var(--step--1)] text-[var(--foreground)] ${focusRing}`}
-                >
-                  {link.label}
-                </a>
-              </li>
-            ))}
-          </ul>
-        </nav>
+        <div className="flex items-center gap-[var(--space-4)]">
+          <nav aria-label="Primary">
+            <ul className="flex items-center gap-[var(--space-4)]">
+              {navLinks.map((link) => (
+                <li key={link.href}>
+                  <a
+                    href={link.href}
+                    className={`font-[family-name:var(--font-body)] text-[length:var(--step--1)] text-[var(--foreground)] ${focusRing}`}
+                  >
+                    {link.label}
+                  </a>
+                </li>
+              ))}
+            </ul>
+          </nav>
+          <ThemeSwitcher />
+        </div>
       </header>
     </>
   )
