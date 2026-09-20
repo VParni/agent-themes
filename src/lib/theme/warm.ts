@@ -56,5 +56,7 @@ export const warmTheme: Theme = {
     border: '#E4D8C7',
     scrim: 'rgba(43, 34, 26, 0.82)',
     onMedia: '#FFF8F0',
+    footerBackground: '#FBF6EF',
+    footerForeground: '#2B221A',
   },
 }

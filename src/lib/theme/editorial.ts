@@ -56,5 +56,7 @@ export const editorialTheme: Theme = {
     border: "#E2DDD5",
     scrim: "rgba(10, 10, 10, 0.82)",
     onMedia: "#FDFCFA",
+    footerBackground: "#141414",
+    footerForeground: "#FAFAF8",
   },
 };

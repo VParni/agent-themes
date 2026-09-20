@@ -32,6 +32,8 @@ export function themeToCssVariables(theme: Theme): Record<string, string> {
     '--border': theme.color.border,
     '--scrim': theme.color.scrim,
     '--on-media': theme.color.onMedia,
+    '--footer-background': theme.color.footerBackground,
+    '--footer-foreground': theme.color.footerForeground,
   }
 
   for (const [step, value] of Object.entries(theme.typography.scale)) {

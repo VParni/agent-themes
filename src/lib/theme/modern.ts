@@ -55,5 +55,7 @@ export const modernTheme: Theme = {
     border: '#E1E4E9',
     scrim: 'rgba(17, 19, 24, 0.82)',
     onMedia: '#FFFFFF',
+    footerBackground: '#FFFFFF',
+    footerForeground: '#111318',
   },
 }

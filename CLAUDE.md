@@ -63,6 +63,7 @@ Every theme object provides:
 - `--border`
 - `--scrim` — overlay gradient color for text legibility over photography
 - `--on-media` — type color for text set directly over photography
+- `--footer-background`, `--footer-foreground` — the site footer's own surface colors
 
 ## Themes
 

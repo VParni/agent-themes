@@ -58,5 +58,7 @@ export interface Theme {
     border: string
     scrim: string
     onMedia: string
+    footerBackground: string
+    footerForeground: string
   }
 }
