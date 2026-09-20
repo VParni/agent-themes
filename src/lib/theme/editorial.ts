@@ -43,6 +43,7 @@ export const editorialTheme: Theme = {
     imageRatio: "3 / 2",
     heroHeight: "min(88svh, 900px)",
     imageFilter: "grayscale(1) contrast(1.05)",
+    imageFit: "cover",
   },
   color: {
     background: "#FAFAF8",

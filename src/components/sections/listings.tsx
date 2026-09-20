@@ -18,14 +18,14 @@ function ListingCard({ listing }: { listing: Listing }) {
   return (
     <Dialog>
       <DialogTrigger
-        className={`flex w-full flex-col gap-[var(--space-2)] rounded-[var(--radius)] text-left ${cardFocusRing}`}
+        className={`flex w-full flex-col overflow-hidden rounded-[var(--radius)] border-[length:var(--border-width)] border-[color:var(--border)] text-left ${cardFocusRing}`}
       >
         <img
           src={listing.imageUrl}
           alt={`Exterior of the home at ${listing.address}`}
-          className="aspect-[var(--image-ratio)] w-full rounded-[var(--radius)] object-cover [filter:var(--image-filter)]"
+          className="aspect-[var(--image-ratio)] w-full [filter:var(--image-filter)] [object-fit:var(--image-fit)]"
         />
-        <div className="flex flex-col gap-[var(--space-1)]">
+        <div className="flex flex-col gap-[var(--space-1)] p-[var(--space-2)]">
           <h3 className="font-[family-name:var(--font-display)] text-[length:var(--step-1)] leading-[var(--leading-tight)] tracking-[var(--tracking-display)] text-[var(--foreground)]">
             {listing.address}
           </h3>
@@ -42,7 +42,7 @@ function ListingCard({ listing }: { listing: Listing }) {
         <img
           src={listing.imageUrl}
           alt={`Exterior of the home at ${listing.address}`}
-          className="aspect-[var(--image-ratio)] w-full rounded-[var(--radius)] object-cover [filter:var(--image-filter)]"
+          className="aspect-[var(--image-ratio)] w-full rounded-[var(--radius)] [filter:var(--image-filter)] [object-fit:var(--image-fit)]"
         />
         <div className="flex flex-col gap-[var(--space-2)]">
           <DialogTitle className="font-[family-name:var(--font-display)] text-[length:var(--step-2)] leading-[var(--leading-tight)] tracking-[var(--tracking-display)] text-[var(--foreground)]">

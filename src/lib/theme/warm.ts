@@ -43,6 +43,7 @@ export const warmTheme: Theme = {
     imageRatio: '16 / 10',
     heroHeight: 'min(82svh, 760px)',
     imageFilter: 'none',
+    imageFit: 'cover',
   },
   color: {
     background: '#FBF6EF',

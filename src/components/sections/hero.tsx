@@ -27,7 +27,7 @@ export function Hero() {
       <img
         src={image.url}
         alt={image.alt}
-        className="absolute inset-0 h-full w-full object-cover [filter:var(--image-filter)]"
+        className="absolute inset-0 h-full w-full [filter:var(--image-filter)] [object-fit:var(--image-fit)]"
       />
 
       <button

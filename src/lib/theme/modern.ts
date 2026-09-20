@@ -42,6 +42,7 @@ export const modernTheme: Theme = {
     imageRatio: '4 / 3',
     heroHeight: 'min(70svh, 640px)',
     imageFilter: 'none',
+    imageFit: 'contain',
   },
   color: {
     background: '#FFFFFF',

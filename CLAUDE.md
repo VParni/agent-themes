@@ -53,6 +53,7 @@ Every theme object provides:
 - `--image-ratio` — aspect ratio for listing photography
 - `--hero-height` — height of the full-bleed hero
 - `--image-filter` — CSS filter applied to hero and listing photography
+- `--image-fit` — CSS object-fit applied to hero and listing photography
 
 **Color**
 - `--background`, `--foreground`
