@@ -54,6 +54,7 @@ Every theme object provides:
 - `--hero-height` — height of the full-bleed hero
 - `--image-filter` — CSS filter applied to hero and listing photography
 - `--image-fit` — CSS object-fit applied to hero and listing photography
+- `--image-inset` — padding around contained photography (0 for cover)
 
 **Color**
 - `--background`, `--foreground`

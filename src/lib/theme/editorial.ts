@@ -44,6 +44,7 @@ export const editorialTheme: Theme = {
     heroHeight: "min(88svh, 900px)",
     imageFilter: "grayscale(1) contrast(1.05)",
     imageFit: "cover",
+    imageInset: "0px",
   },
   color: {
     background: "#FAFAF8",

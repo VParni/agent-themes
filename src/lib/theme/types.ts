@@ -46,6 +46,7 @@ export interface Theme {
     heroHeight: string
     imageFilter: string
     imageFit: string
+    imageInset: string
   }
   color: {
     background: string

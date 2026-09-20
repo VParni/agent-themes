@@ -44,6 +44,7 @@ export const warmTheme: Theme = {
     heroHeight: 'min(82svh, 760px)',
     imageFilter: 'none',
     imageFit: 'cover',
+    imageInset: '0px',
   },
   color: {
     background: '#FBF6EF',

@@ -43,6 +43,7 @@ export const modernTheme: Theme = {
     heroHeight: 'min(70svh, 640px)',
     imageFilter: 'none',
     imageFit: 'contain',
+    imageInset: '12px',
   },
   color: {
     background: '#FFFFFF',
