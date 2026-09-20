@@ -35,6 +35,7 @@ export const modernTheme: Theme = {
     },
     sectionY: '96px',
     gutter: '24px',
+    gutterMobile: '12px',
   },
   form: {
     radius: '6px',

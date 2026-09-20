@@ -38,6 +38,7 @@ export interface Theme {
     scale: ThemeSpaceScale
     sectionY: string
     gutter: string
+    gutterMobile: string
   }
   form: {
     radius: string

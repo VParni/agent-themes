@@ -36,6 +36,7 @@ export const editorialTheme: Theme = {
     },
     sectionY: "160px",
     gutter: "40px",
+    gutterMobile: "16px",
   },
   form: {
     radius: "0px",

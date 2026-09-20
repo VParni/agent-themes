@@ -1,14 +1,14 @@
-import { agent } from '@/data/agent'
+import { agent } from "@/data/agent";
 
-const phoneHref = `tel:+1${agent.phone.replace(/\D/g, '')}`
-const emailHref = `mailto:${agent.email}`
+const phoneHref = `tel:+1${agent.phone.replace(/\D/g, "")}`;
+const emailHref = `mailto:${agent.email}`;
 
 export function Contact() {
   return (
     <section
       id="contact"
       aria-labelledby="contact-heading"
-      className="px-[var(--gutter)] py-[var(--section-y)]"
+      className="px-[var(--gutter-mobile)] py-[var(--section-y)] sm:px-[var(--gutter)]"
     >
       <div className="flex flex-col gap-[var(--space-3)]">
         <h2
@@ -18,8 +18,8 @@ export function Contact() {
           Contact
         </h2>
         <p className="max-w-[var(--measure)] font-[family-name:var(--font-body)] text-[length:var(--step-0)] leading-[var(--leading-normal)] text-[var(--foreground)]">
-          Have a property in mind, or thinking about what&rsquo;s next? Call or
-          email directly — I answer both myself.
+          Have a property in mind, or thinking about what&rsquo;s next? <br />
+          Call or email directly I answer both myself.
         </p>
         <div className="flex flex-col gap-[var(--space-1)] font-[family-name:var(--font-body)] text-[length:var(--step-0)] text-[var(--foreground)]">
           <a href={phoneHref}>{agent.phone}</a>
@@ -27,5 +27,5 @@ export function Contact() {
         </div>
       </div>
     </section>
-  )
+  );
 }

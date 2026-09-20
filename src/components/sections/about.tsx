@@ -1,17 +1,17 @@
-import { agent } from '@/data/agent'
+import { agent } from "@/data/agent";
 
 export function About() {
   return (
     <section
       id="about"
       aria-labelledby="about-heading"
-      className="px-[var(--gutter)] py-[var(--section-y)]"
+      className="px-[var(--gutter-mobile)] py-[var(--section-y)] sm:px-[var(--gutter)]"
     >
       <div className="flex flex-col gap-[var(--space-6)] sm:flex-row sm:items-start">
         <img
           src={agent.photoUrl}
           alt={`Portrait of ${agent.name}`}
-          className="block h-auto w-full sm:w-auto sm:basis-1/3"
+          className="block h-auto w-full [filter:var(--image-filter)] sm:w-auto sm:basis-1/3"
         />
         <div className="flex flex-col gap-[var(--space-3)] sm:basis-2/3">
           <h2
@@ -26,5 +26,5 @@ export function About() {
         </div>
       </div>
     </section>
-  )
+  );
 }

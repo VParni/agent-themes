@@ -36,6 +36,7 @@ export const warmTheme: Theme = {
     },
     sectionY: '120px',
     gutter: '36px',
+    gutterMobile: '16px',
   },
   form: {
     radius: '16px',

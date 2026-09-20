@@ -34,7 +34,7 @@ export function Hero() {
         type="button"
         aria-label="Previous photo"
         onClick={() => goTo(index - 1)}
-        className={`absolute top-1/2 left-[var(--gutter)] flex h-[calc(var(--space-4)*2)] w-[calc(var(--space-4)*2)] -translate-y-1/2 items-center justify-center rounded-[var(--radius)] bg-[var(--scrim)] text-[var(--on-media)] ${controlFocusRing}`}
+        className={`absolute top-1/2 left-[var(--gutter-mobile)] flex h-[calc(var(--space-4)*2)] w-[calc(var(--space-4)*2)] -translate-y-1/2 items-center justify-center rounded-[var(--radius)] bg-[var(--scrim)] text-[var(--on-media)] sm:left-[var(--gutter)] ${controlFocusRing}`}
       >
         <ChevronLeft aria-hidden="true" className="h-[var(--space-4)] w-[var(--space-4)]" />
       </button>
@@ -43,7 +43,7 @@ export function Hero() {
         type="button"
         aria-label="Next photo"
         onClick={() => goTo(index + 1)}
-        className={`absolute top-1/2 right-[var(--gutter)] flex h-[calc(var(--space-4)*2)] w-[calc(var(--space-4)*2)] -translate-y-1/2 items-center justify-center rounded-[var(--radius)] bg-[var(--scrim)] text-[var(--on-media)] ${controlFocusRing}`}
+        className={`absolute top-1/2 right-[var(--gutter-mobile)] flex h-[calc(var(--space-4)*2)] w-[calc(var(--space-4)*2)] -translate-y-1/2 items-center justify-center rounded-[var(--radius)] bg-[var(--scrim)] text-[var(--on-media)] sm:right-[var(--gutter)] ${controlFocusRing}`}
       >
         <ChevronRight aria-hidden="true" className="h-[var(--space-4)] w-[var(--space-4)]" />
       </button>
@@ -74,7 +74,7 @@ export function Hero() {
         {`Showing photo ${index + 1} of ${heroImages.length}: ${image.alt}`}
       </p>
 
-      <div className="absolute bottom-[var(--space-6)] left-[var(--gutter)] flex max-w-[var(--measure)] flex-col gap-[var(--space-2)] rounded-[var(--radius)] bg-[var(--scrim)] px-[var(--space-4)] py-[var(--space-3)] text-[var(--on-media)]">
+      <div className="absolute bottom-[var(--space-6)] left-[var(--gutter-mobile)] right-[var(--gutter-mobile)] flex max-w-[var(--measure)] flex-col gap-[var(--space-2)] rounded-[var(--radius)] bg-[var(--scrim)] px-[var(--space-4)] py-[var(--space-3)] text-[var(--on-media)] sm:right-auto sm:left-[var(--gutter)]">
         <div className="flex flex-col gap-[var(--space-1)]">
           <h1 className="font-[family-name:var(--font-display)] text-[length:var(--step-1)] leading-[var(--leading-tight)] tracking-[var(--tracking-display)]">
             {agent.name}

@@ -46,6 +46,7 @@ Every theme object provides:
 - `--space-1` through `--space-8` — the spacing scale
 - `--section-y` — vertical padding between major sections
 - `--gutter` — horizontal page gutter
+- `--gutter-mobile` — horizontal page gutter below the sm breakpoint (640px)
 
 **Form**
 - `--radius` — border radius
