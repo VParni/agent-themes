@@ -9,6 +9,7 @@ export function themeToCssVariables(theme: Theme): Record<string, string> {
   const vars: Record<string, string> = {
     '--font-display': theme.typography.fontDisplay,
     '--font-body': theme.typography.fontBody,
+    '--weight-display': theme.typography.weightDisplay,
     '--leading-tight': theme.typography.leadingTight,
     '--leading-normal': theme.typography.leadingNormal,
     '--leading-loose': theme.typography.leadingLoose,
@@ -26,6 +27,7 @@ export function themeToCssVariables(theme: Theme): Record<string, string> {
     '--image-fit': theme.form.imageFit,
     '--image-inset': theme.form.imageInset,
     '--background': theme.color.background,
+    '--background-alt': theme.color.backgroundAlt,
     '--foreground': theme.color.foreground,
     '--muted': theme.color.muted,
     '--muted-foreground': theme.color.mutedForeground,

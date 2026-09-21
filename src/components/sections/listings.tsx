@@ -1,4 +1,5 @@
 import { Dialog, DialogContent, DialogTitle, DialogTrigger } from '@/components/ui/dialog'
+import { SectionEyebrow } from '@/components/section-eyebrow'
 import { listings, type Listing } from '@/data/agent'
 
 const priceFormatter = new Intl.NumberFormat('en-US', {
@@ -42,7 +43,7 @@ function ListingCard({ listing }: { listing: Listing }) {
       >
         <ListingImage listing={listing} />
         <div className="flex flex-col gap-[var(--space-1)] p-[var(--space-2)]">
-          <h3 className="font-[family-name:var(--font-display)] text-[length:var(--step-1)] leading-[var(--leading-tight)] tracking-[var(--tracking-display)] text-[var(--foreground)]">
+          <h3 className="font-[family-name:var(--font-display)] [font-weight:var(--weight-display)] text-[length:var(--step-1)] leading-[var(--leading-tight)] tracking-[var(--tracking-display)] text-[var(--foreground)]">
             {listing.address}
           </h3>
           <p className="font-[family-name:var(--font-body)] text-[length:var(--step-0)] leading-[var(--leading-normal)] text-[var(--foreground)]">
@@ -57,7 +58,7 @@ function ListingCard({ listing }: { listing: Listing }) {
       <DialogContent className="max-w-[calc(100%-var(--gutter-mobile)*2)] gap-[var(--space-4)] rounded-[var(--radius)] border-[length:var(--surface-border-width)] border-[color:var(--border)] bg-[var(--background)] p-[var(--space-4)] text-[length:var(--step-0)] text-[var(--foreground)] ring-0 ring-[var(--border)] sm:max-w-[var(--measure)]">
         <ListingImage listing={listing} className="rounded-[var(--radius)]" />
         <div className="flex flex-col gap-[var(--space-2)]">
-          <DialogTitle className="font-[family-name:var(--font-display)] text-[length:var(--step-2)] leading-[var(--leading-tight)] tracking-[var(--tracking-display)] text-[var(--foreground)]">
+          <DialogTitle className="font-[family-name:var(--font-display)] [font-weight:var(--weight-display)] text-[length:var(--step-2)] leading-[var(--leading-tight)] tracking-[var(--tracking-display)] text-[var(--foreground)]">
             {listing.address}
           </DialogTitle>
           <p className="font-[family-name:var(--font-body)] text-[length:var(--step-1)] leading-[var(--leading-normal)] text-[var(--foreground)]">
@@ -80,11 +81,12 @@ export function Listings() {
     <section
       id="listings"
       aria-labelledby="listings-heading"
-      className="px-[var(--gutter-mobile)] py-[var(--section-y)] sm:px-[var(--gutter)]"
+      className="bg-[var(--background)] px-[var(--gutter-mobile)] py-[var(--section-y)] text-[var(--foreground)] sm:px-[var(--gutter)]"
     >
+      <SectionEyebrow label="Listings" />
       <h2
         id="listings-heading"
-        className="font-[family-name:var(--font-display)] text-[length:var(--step-3)] leading-[var(--leading-tight)] tracking-[var(--tracking-display)] text-[var(--foreground)]"
+        className="mt-[var(--space-2)] font-[family-name:var(--font-display)] [font-weight:var(--weight-display)] text-[length:var(--step-3)] leading-[var(--leading-tight)] tracking-[var(--tracking-display)] text-[var(--foreground)]"
       >
         Listings
       </h2>

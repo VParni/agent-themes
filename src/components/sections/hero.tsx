@@ -83,7 +83,7 @@ export function Hero() {
 
         <div className="absolute bottom-[var(--space-6)] left-[var(--gutter-mobile)] right-[var(--gutter-mobile)] flex max-w-[var(--measure)] flex-col gap-[var(--space-2)] rounded-[var(--radius)] bg-[var(--scrim)] px-[var(--space-4)] py-[var(--space-3)] text-[var(--on-media)] sm:right-auto sm:left-[var(--gutter)]">
           <div className="flex flex-col gap-[var(--space-1)]">
-            <h1 className="font-[family-name:var(--font-display)] text-[length:var(--step-1)] leading-[var(--leading-tight)] tracking-[var(--tracking-display)]">
+            <h1 className="font-[family-name:var(--font-display)] [font-weight:var(--weight-display)] text-[length:var(--step-1)] leading-[var(--leading-tight)] tracking-[var(--tracking-display)]">
               {agent.name}
             </h1>
             <p className="font-[family-name:var(--font-body)] text-[length:var(--step-0)] leading-[var(--leading-normal)]">

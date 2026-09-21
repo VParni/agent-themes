@@ -37,6 +37,7 @@ Every theme object provides:
 **Typography**
 - `--font-display` — headings
 - `--font-body` — body copy
+- `--weight-display` — font-weight for display type
 - `--step--1` through `--step-5` — the type scale, six steps
 - `--leading-tight`, `--leading-normal`, `--leading-loose`
 - `--tracking-display` — letter spacing for headings
@@ -63,6 +64,8 @@ Every theme object provides:
 
 **Color**
 - `--background`, `--foreground`
+- `--background-alt` — alternate section background, for banding
+  between sections (defaults to `--background` if a theme doesn't use it)
 - `--muted`, `--muted-foreground`
 - `--accent`, `--accent-foreground`
 - `--border`

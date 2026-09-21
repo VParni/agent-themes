@@ -7,6 +7,7 @@ export const modernTheme: Theme = {
   typography: {
     fontDisplay: "'Geist', sans-serif",
     fontBody: "'Geist', sans-serif",
+    weightDisplay: '400',
     scale: {
       '-1': '13px',
       '0': '15px',
@@ -49,6 +50,7 @@ export const modernTheme: Theme = {
   },
   color: {
     background: '#FFFFFF',
+    backgroundAlt: '#FFFFFF',
     foreground: '#111318',
     muted: '#F2F3F5',
     mutedForeground: '#5B6470',

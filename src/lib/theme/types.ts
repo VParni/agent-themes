@@ -27,6 +27,7 @@ export interface Theme {
   typography: {
     fontDisplay: string
     fontBody: string
+    weightDisplay: string
     scale: ThemeTypeScale
     leadingTight: string
     leadingNormal: string
@@ -52,6 +53,7 @@ export interface Theme {
   }
   color: {
     background: string
+    backgroundAlt: string
     foreground: string
     muted: string
     mutedForeground: string

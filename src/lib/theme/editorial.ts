@@ -8,6 +8,7 @@ export const editorialTheme: Theme = {
   typography: {
     fontDisplay: "'Fraunces', serif",
     fontBody: "'Inter', sans-serif",
+    weightDisplay: "300",
     scale: {
       "-1": "14px",
       "0": "18px",
@@ -49,16 +50,17 @@ export const editorialTheme: Theme = {
     imageInset: "0px",
   },
   color: {
-    background: "#FAFAF8",
-    foreground: "#141414",
+    background: "#F6F0E6",
+    backgroundAlt: "#EEE5D6",
+    foreground: "#34322C",
     muted: "#EFEEEA",
-    mutedForeground: "#6B6864",
-    accent: "#1A3D32",
-    accentForeground: "#FDFCFA",
+    mutedForeground: "#665F52",
+    accent: "#5F6B58",
+    accentForeground: "#F6F0E6",
     border: "#E2DDD5",
     scrim: "rgba(10, 10, 10, 0.82)",
     onMedia: "#FDFCFA",
-    footerBackground: "#141414",
-    footerForeground: "#FAFAF8",
+    footerBackground: "#34322C",
+    footerForeground: "#F6F0E6",
   },
 };

@@ -134,7 +134,7 @@ export function SiteHeader() {
         Skip to content
       </a>
       <header className="sticky top-0 z-40 flex items-center justify-between gap-[var(--space-2)] border-b-[length:var(--surface-border-width)] border-b-[color:var(--border)] bg-[var(--background)] px-[var(--gutter-mobile)] py-[var(--space-3)] sm:px-[var(--gutter)] lg:gap-[var(--space-4)]">
-        <span className="font-[family-name:var(--font-display)] text-[length:var(--step-0)] text-[var(--foreground)]">
+        <span className="font-[family-name:var(--font-display)] [font-weight:var(--weight-display)] text-[length:var(--step-0)] text-[var(--foreground)]">
           {agent.name}
         </span>
         <div className="hidden items-center gap-[var(--space-4)] lg:flex">

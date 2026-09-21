@@ -8,6 +8,7 @@ export const warmTheme: Theme = {
   typography: {
     fontDisplay: "'Source Serif 4', serif",
     fontBody: "'Source Sans 3', sans-serif",
+    weightDisplay: '400',
     scale: {
       '-1': '14px',
       '0': '17px',
@@ -50,6 +51,7 @@ export const warmTheme: Theme = {
   },
   color: {
     background: '#FBF6EF',
+    backgroundAlt: '#FBF6EF',
     foreground: '#2B221A',
     muted: '#F1E8DC',
     mutedForeground: '#7A6A58',

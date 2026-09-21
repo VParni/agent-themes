@@ -1,3 +1,4 @@
+import { SectionEyebrow } from "@/components/section-eyebrow";
 import { agent } from "@/data/agent";
 
 const phoneHref = `tel:+1${agent.phone.replace(/\D/g, "")}`;
@@ -8,12 +9,13 @@ export function Contact() {
     <section
       id="contact"
       aria-labelledby="contact-heading"
-      className="px-[var(--gutter-mobile)] py-[var(--section-y)] sm:px-[var(--gutter)]"
+      className="bg-[var(--background)] px-[var(--gutter-mobile)] py-[var(--section-y)] text-[var(--foreground)] sm:px-[var(--gutter)]"
     >
       <div className="flex flex-col gap-[var(--space-3)]">
+        <SectionEyebrow label="Contact" />
         <h2
           id="contact-heading"
-          className="font-[family-name:var(--font-display)] text-[length:var(--step-3)] leading-[var(--leading-tight)] tracking-[var(--tracking-display)] text-[var(--foreground)]"
+          className="font-[family-name:var(--font-display)] [font-weight:var(--weight-display)] text-[length:var(--step-3)] leading-[var(--leading-tight)] tracking-[var(--tracking-display)] text-[var(--foreground)]"
         >
           Contact
         </h2>
