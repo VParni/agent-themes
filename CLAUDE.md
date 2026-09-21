@@ -57,6 +57,8 @@ Every theme object provides:
   surfaces (separate from `--border-width` so a theme can drop surface
   borders without weakening focus visibility)
 - `--image-ratio` — aspect ratio for listing photography
+- `--card-ratio` — aspect ratio for service cards at sm+ (dropped on
+  mobile, where cards are single-column and full-width)
 - `--hero-height` — height of the full-bleed hero
 - `--image-filter` — CSS filter applied to hero and listing photography
 - `--image-fit` — CSS object-fit applied to hero and listing photography

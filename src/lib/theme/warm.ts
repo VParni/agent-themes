@@ -44,6 +44,7 @@ export const warmTheme: Theme = {
     borderWidth: '1px',
     surfaceBorderWidth: '1px',
     imageRatio: '16 / 10',
+    cardRatio: '1 / 1.05',
     heroHeight: 'min(82svh, 760px)',
     imageFilter: 'none',
     imageFit: 'cover',

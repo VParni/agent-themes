@@ -22,6 +22,7 @@ export function themeToCssVariables(theme: Theme): Record<string, string> {
     '--border-width': theme.form.borderWidth,
     '--surface-border-width': theme.form.surfaceBorderWidth,
     '--image-ratio': theme.form.imageRatio,
+    '--card-ratio': theme.form.cardRatio,
     '--hero-height': theme.form.heroHeight,
     '--image-filter': theme.form.imageFilter,
     '--image-fit': theme.form.imageFit,

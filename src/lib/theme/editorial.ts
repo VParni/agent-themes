@@ -44,6 +44,7 @@ export const editorialTheme: Theme = {
     borderWidth: "1px",
     surfaceBorderWidth: "0px",
     imageRatio: "3 / 2",
+    cardRatio: "1 / 1.05",
     heroHeight: "min(88svh, 900px)",
     imageFilter: "sepia(0.12) saturate(0.9) contrast(1.02) brightness(1.02)",
     imageFit: "cover",

@@ -43,6 +43,7 @@ export const modernTheme: Theme = {
     borderWidth: '1px',
     surfaceBorderWidth: '1px',
     imageRatio: '4 / 3',
+    cardRatio: '1 / 1.05',
     heroHeight: 'min(70svh, 640px)',
     imageFilter: 'none',
     imageFit: 'contain',

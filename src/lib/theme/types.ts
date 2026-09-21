@@ -46,6 +46,7 @@ export interface Theme {
     borderWidth: string
     surfaceBorderWidth: string
     imageRatio: string
+    cardRatio: string
     heroHeight: string
     imageFilter: string
     imageFit: string
