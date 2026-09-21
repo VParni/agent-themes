@@ -29,6 +29,9 @@ export function themeToCssVariables(theme: Theme): Record<string, string> {
     '--image-inset': theme.form.imageInset,
     '--background': theme.color.background,
     '--background-alt': theme.color.backgroundAlt,
+    // A direct alias, not per-theme data — always points at --background-alt,
+    // so it can never drift out of sync with the value About uses.
+    '--card-background': 'var(--background-alt)',
     '--foreground': theme.color.foreground,
     '--muted': theme.color.muted,
     '--muted-foreground': theme.color.mutedForeground,

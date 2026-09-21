@@ -68,6 +68,8 @@ Every theme object provides:
 - `--background`, `--foreground`
 - `--background-alt` — alternate section background, for banding
   between sections (defaults to `--background` if a theme doesn't use it)
+- `--card-background` — always equal to `--background-alt` (a direct
+  alias, not a separate per-theme value); used for listing cards
 - `--muted`, `--muted-foreground`
 - `--accent`, `--accent-foreground`
 - `--border`

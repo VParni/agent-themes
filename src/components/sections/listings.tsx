@@ -39,7 +39,7 @@ function ListingCard({ listing }: { listing: Listing }) {
   return (
     <Dialog>
       <DialogTrigger
-        className={`flex w-full flex-col overflow-hidden rounded-[var(--radius)] border-[length:var(--surface-border-width)] border-[color:var(--border)] text-left ${cardFocusRing}`}
+        className={`flex w-full flex-col overflow-hidden rounded-[var(--radius)] border-[length:var(--surface-border-width)] border-[color:var(--border)] bg-[var(--card-background)] text-left [box-shadow:0_var(--space-1)_var(--space-1)_color-mix(in_oklab,var(--foreground)_12%,transparent)] ${cardFocusRing}`}
       >
         <ListingImage listing={listing} />
         <div className="flex flex-col gap-[var(--space-1)] p-[var(--space-2)]">
