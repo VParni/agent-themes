@@ -38,7 +38,7 @@ function ListingCard({ listing }: { listing: Listing }) {
   return (
     <Dialog>
       <DialogTrigger
-        className={`flex w-full flex-col overflow-hidden rounded-[var(--radius)] border-[length:var(--border-width)] border-[color:var(--border)] text-left ${cardFocusRing}`}
+        className={`flex w-full flex-col overflow-hidden rounded-[var(--radius)] border-[length:var(--surface-border-width)] border-[color:var(--border)] text-left ${cardFocusRing}`}
       >
         <ListingImage listing={listing} />
         <div className="flex flex-col gap-[var(--space-1)] p-[var(--space-2)]">
@@ -54,7 +54,7 @@ function ListingCard({ listing }: { listing: Listing }) {
         </div>
       </DialogTrigger>
 
-      <DialogContent className="max-w-[calc(100%-var(--gutter-mobile)*2)] gap-[var(--space-4)] rounded-[var(--radius)] border-[length:var(--border-width)] border-[color:var(--border)] bg-[var(--background)] p-[var(--space-4)] text-[length:var(--step-0)] text-[var(--foreground)] ring-0 ring-[var(--border)] sm:max-w-[var(--measure)]">
+      <DialogContent className="max-w-[calc(100%-var(--gutter-mobile)*2)] gap-[var(--space-4)] rounded-[var(--radius)] border-[length:var(--surface-border-width)] border-[color:var(--border)] bg-[var(--background)] p-[var(--space-4)] text-[length:var(--step-0)] text-[var(--foreground)] ring-0 ring-[var(--border)] sm:max-w-[var(--measure)]">
         <ListingImage listing={listing} className="rounded-[var(--radius)]" />
         <div className="flex flex-col gap-[var(--space-2)]">
           <DialogTitle className="font-[family-name:var(--font-display)] text-[length:var(--step-2)] leading-[var(--leading-tight)] tracking-[var(--tracking-display)] text-[var(--foreground)]">

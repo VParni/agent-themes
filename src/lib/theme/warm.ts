@@ -41,6 +41,7 @@ export const warmTheme: Theme = {
   form: {
     radius: '16px',
     borderWidth: '1px',
+    surfaceBorderWidth: '1px',
     imageRatio: '16 / 10',
     heroHeight: 'min(82svh, 760px)',
     imageFilter: 'none',

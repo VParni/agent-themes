@@ -43,6 +43,7 @@ export interface Theme {
   form: {
     radius: string
     borderWidth: string
+    surfaceBorderWidth: string
     imageRatio: string
     heroHeight: string
     imageFilter: string

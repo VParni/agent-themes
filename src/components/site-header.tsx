@@ -50,10 +50,10 @@ function ThemeSwitcher({ onSelect }: { onSelect?: () => void }) {
               setThemeId(id as ThemeId)
               onSelect?.()
             }}
-            className={`rounded-[var(--radius)] border-[length:var(--border-width)] border-[color:var(--border)] px-[var(--space-2)] py-[var(--space-1)] font-[family-name:var(--font-body)] text-[length:var(--step--1)] ${
+            className={`rounded-[var(--radius)] border-[length:var(--surface-border-width)] border-[color:var(--border)] px-[var(--space-2)] py-[var(--space-1)] font-[family-name:var(--font-body)] text-[length:var(--step--1)] ${
               isActive
                 ? 'bg-[var(--accent)] text-[var(--accent-foreground)]'
-                : 'bg-transparent text-[var(--foreground)]'
+                : 'bg-[var(--muted)] text-[var(--foreground)]'
             } ${focusRing}`}
           >
             {theme.name}
@@ -133,7 +133,7 @@ export function SiteHeader() {
       >
         Skip to content
       </a>
-      <header className="sticky top-0 z-40 flex items-center justify-between gap-[var(--space-2)] border-b-[length:var(--border-width)] border-b-[color:var(--border)] bg-[var(--background)] px-[var(--gutter-mobile)] py-[var(--space-3)] sm:px-[var(--gutter)] lg:gap-[var(--space-4)]">
+      <header className="sticky top-0 z-40 flex items-center justify-between gap-[var(--space-2)] border-b-[length:var(--surface-border-width)] border-b-[color:var(--border)] bg-[var(--background)] px-[var(--gutter-mobile)] py-[var(--space-3)] sm:px-[var(--gutter)] lg:gap-[var(--space-4)]">
         <span className="font-[family-name:var(--font-display)] text-[length:var(--step-0)] text-[var(--foreground)]">
           {agent.name}
         </span>

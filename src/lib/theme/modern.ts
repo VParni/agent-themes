@@ -40,6 +40,7 @@ export const modernTheme: Theme = {
   form: {
     radius: '6px',
     borderWidth: '1px',
+    surfaceBorderWidth: '1px',
     imageRatio: '4 / 3',
     heroHeight: 'min(70svh, 640px)',
     imageFilter: 'none',

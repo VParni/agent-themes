@@ -50,7 +50,11 @@ Every theme object provides:
 
 **Form**
 - `--radius` — border radius
-- `--border-width`
+- `--border-width` — focus ring thickness (and any other border not
+  covered by `--surface-border-width`)
+- `--surface-border-width` — border width for cards, dialogs, and other UI
+  surfaces (separate from `--border-width` so a theme can drop surface
+  borders without weakening focus visibility)
 - `--image-ratio` — aspect ratio for listing photography
 - `--hero-height` — height of the full-bleed hero
 - `--image-filter` — CSS filter applied to hero and listing photography

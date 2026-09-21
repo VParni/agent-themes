@@ -41,6 +41,7 @@ export const editorialTheme: Theme = {
   form: {
     radius: "0px",
     borderWidth: "1px",
+    surfaceBorderWidth: "0px",
     imageRatio: "3 / 2",
     heroHeight: "min(88svh, 900px)",
     imageFilter: "grayscale(1) contrast(1.05)",

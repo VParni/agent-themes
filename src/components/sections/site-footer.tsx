@@ -7,7 +7,7 @@ export function SiteFooter() {
   const year = new Date().getFullYear()
 
   return (
-    <footer className="border-t-[length:var(--border-width)] border-t-[color:var(--border)] bg-[var(--footer-background)] px-[var(--gutter-mobile)] py-[var(--section-y)] text-[var(--footer-foreground)] sm:px-[var(--gutter)]">
+    <footer className="border-t-[length:var(--surface-border-width)] border-t-[color:var(--border)] bg-[var(--footer-background)] px-[var(--gutter-mobile)] py-[var(--section-y)] text-[var(--footer-foreground)] sm:px-[var(--gutter)]">
       <div className="flex flex-col gap-[var(--space-2)]">
         <p className="font-[family-name:var(--font-display)] text-[length:var(--step-0)]">
           {agent.name}

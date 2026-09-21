@@ -19,6 +19,7 @@ export function themeToCssVariables(theme: Theme): Record<string, string> {
     '--gutter-mobile': theme.space.gutterMobile,
     '--radius': theme.form.radius,
     '--border-width': theme.form.borderWidth,
+    '--surface-border-width': theme.form.surfaceBorderWidth,
     '--image-ratio': theme.form.imageRatio,
     '--hero-height': theme.form.heroHeight,
     '--image-filter': theme.form.imageFilter,
