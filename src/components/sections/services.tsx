@@ -19,7 +19,7 @@ export function Services() {
         {services.map((service) => (
           <div
             key={service.title}
-            className="flex min-h-[calc((2*var(--space-4))_+_(var(--step-1)*var(--leading-tight))_+_var(--space-2)_+_(2*var(--step-0)*var(--leading-normal)))] flex-col justify-between gap-[var(--space-2)] rounded-[var(--radius)] bg-[var(--accent)] p-[var(--space-4)] text-[var(--accent-foreground)] sm:aspect-[var(--card-ratio)] sm:min-h-0"
+            className="flex flex-col gap-[var(--space-2)] rounded-[var(--radius)] bg-[var(--accent)] p-[var(--space-4)] text-[var(--accent-foreground)] sm:aspect-[var(--card-ratio)] sm:justify-between"
           >
             <h3 className="font-[family-name:var(--font-display)] [font-weight:var(--weight-display)] text-[length:var(--step-1)] leading-[var(--leading-tight)] tracking-[var(--tracking-display)]">
               {service.title}
