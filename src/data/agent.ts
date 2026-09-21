@@ -22,6 +22,11 @@ export interface HeroImage {
   alt: string;
 }
 
+export interface Service {
+  title: string;
+  description: string;
+}
+
 export const agent: Agent = {
   name: "Dana Ruiz",
   tagline:
@@ -100,5 +105,28 @@ export const heroImages: HeroImage[] = [
   {
     url: listings[3].imageUrl,
     alt: "White farmhouse-style two-story home with board-and-batten siding and a three-car garage",
+  },
+];
+
+export const services: Service[] = [
+  {
+    title: "Pricing & Valuation",
+    description:
+      "Recent comparable sales and a clear pricing rationale before anything is listed.",
+  },
+  {
+    title: "Listing Preparation",
+    description:
+      "Photography, staging guidance, and a pre-inspection plan so there are no surprises.",
+  },
+  {
+    title: "Offers & Negotiation",
+    description:
+      "Every offer compared line by line, terms and contingencies included.",
+  },
+  {
+    title: "Closing Support",
+    description:
+      "Inspection, appraisal, and paperwork managed through to closing day.",
   },
 ];

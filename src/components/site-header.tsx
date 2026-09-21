@@ -10,6 +10,7 @@ const focusRing =
 const navLinks = [
   { href: '#listings', label: 'Listings' },
   { href: '#about', label: 'About' },
+  { href: '#services', label: 'Services' },
   { href: '#contact', label: 'Contact' },
 ]
 
