@@ -1,4 +1,4 @@
-gent Themes
+Agent Themes
 
 Live site: (https://agent-themes.vercel.app/)
 
